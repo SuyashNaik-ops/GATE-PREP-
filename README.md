@@ -8,7 +8,7 @@ Need to speed up man wtf i am doin
 
 A structured study tracker and resource index for **GATE Computer Science & Information Technology (CS/IT)**—built to keep notes, PYQs, and mock analysis in one place.
 
-## Repository Structure
+ Repository Structure
 
 - `README.md` — Overview, syllabus checklist, and study rules
 - `notes/` — One-page short notes, formulas, and diagrams per subject
